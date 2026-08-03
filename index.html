@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserva de Camisas - JIMM</title>
+  <!-- Linkando o arquivo CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Pedidos de Camisa - JIMM 👕</h2>
+
+    <div class="form-group">
+      <label>Nome Completo:</label>
+      <input type="text" id="nome" placeholder="Seu nome completo" required>
+    </div>
+
+    <div class="form-group">
+      <label>Apelido para a Camisa:</label>
+      <input type="text" id="apelido" placeholder="Apelido" required>
+    </div>
+
+    <div class="form-group">
+      <label>Tamanho:</label>
+      <select id="tamanho">
+        <option value="" disabled selected>Escolha o tamanho...</option>
+        <option value="PP">PP</option>
+        <option value="P">P</option>
+        <option value="M">M</option>
+        <option value="G">G</option>
+        <option value="GG">GG</option>
+        <option value="XGG">XGG</option>
+      </select>
+    </div>
+
+    <h3>Escolha seu Número 🔢</h3>
+    <p class="aviso">Preencha os dados acima e clique em um número disponível.</p>
+    
+    <div id="grade-numeros">
+      <!-- O JavaScript vai criar os botões aqui automaticamente -->
+    </div>
+  </div>
+
+  <!-- Linkando o arquivo JS (type="module" é obrigatório para o Firebase) -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>

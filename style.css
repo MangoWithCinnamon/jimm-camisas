@@ -1,0 +1,80 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 600px;
+}
+
+h2, h3 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+.aviso {
+  font-size: 14px;
+  color: #666;
+  text-align: center;
+}
+
+#grade-numeros {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(50px, 1fr));
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.numero-btn {
+  padding: 15px 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+  border: 1px solid #3498db;
+  background-color: #eaf2f8;
+  color: #2980b9;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.numero-btn:hover:not(.reservado) {
+  background-color: #3498db;
+  color: white;
+}
+
+.reservado {
+  background-color: #e74c3c;
+  border-color: #c0392b;
+  color: white;
+  cursor: not-allowed;
+  opacity: 0.8;
+}
